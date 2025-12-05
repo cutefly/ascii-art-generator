@@ -22,3 +22,5 @@ instance/
 .coverage
 .pytest_cache/
 htmlcov/
+.gemini/
+gha-creds-*.json
